@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sticky 左侧菜单 + 图文滚动高亮效果</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="page-hero">
+    <div class="page-hero__inner">
+      <p class="eyebrow">Sticky Scroll Section Demo</p>
+      <h1>左侧粘性菜单跟随 H2 标题高亮</h1>
+      <p>
+        这是一个完整的 HTML 示例：左侧菜单在内容区域内保持粘性，右侧图文内容左右交替排列。
+        滚动到不同内容时，菜单会自动高亮对应标题。
+      </p>
+    </div>
+  </header>
+
+  <main>
+    <!-- 模拟上方普通内容，方便观察 sticky 开始吸附的位置 -->
+    <section class="intro-section">
+      <div class="container narrow">
+        <h2>页面介绍区域</h2>
+        <p>
+          向下滚动到下一屏时，左侧菜单会开始固定在视口左侧；当整个图文区域滚动结束后，菜单会自动停止，不会继续跟随到页面底部。
+        </p>
+      </div>
+    </section>
+
+    <!-- 核心效果区域：sticky 菜单会被这个外层容器限制住 -->
+    <section class="sticky-showcase" id="stickyShowcase">
+      <div class="sticky-layout container">
+        <aside class="sticky-menu" aria-label="页面章节导航">
+          <div class="sticky-menu__title">目录</div>
+          <nav class="sticky-menu__nav">
+            <a href="#section-privacy" class="is-active">隐私优先的设计理念</a>
+            <a href="#section-partner">值得长期合作的伙伴</a>
+            <a href="#section-business">更高效的业务系统</a>
+            <a href="#section-products">灵活组合的产品方案</a>
+            <a href="#section-community">面向未来的社区承诺</a>
+          </nav>
+        </aside>
+
+        <div class="content-track">
+          <article class="content-panel" id="section-privacy">
+            <div class="content-panel__media">
+              <img src="images/pattern-01.svg" alt="蓝绿色花纹渐变图" />
+            </div>
+            <div class="content-panel__text">
+              <span class="content-panel__number">01</span>
+              <h2>隐私优先的设计理念</h2>
+              <p>
+                我们把隐私保护作为产品设计的基础，而不是后期附加的功能。清晰、透明、可控，才能让用户更安心地使用数字工具。
+              </p>
+              <a class="text-link" href="#section-privacy">了解隐私理念</a>
+            </div>
+          </article>
+
+          <article class="content-panel" id="section-partner">
+            <div class="content-panel__media">
+              <img src="images/pattern-02.svg" alt="红橙色花纹渐变图" />
+            </div>
+            <div class="content-panel__text">
+              <span class="content-panel__number">02</span>
+              <h2>值得长期合作的伙伴</h2>
+              <p>
+                好的软件应该减少问题，而不是制造更多锁定和成本。我们更关注长期关系，用稳定、透明的方式支持企业成长。
+              </p>
+              <a class="text-link" href="#section-partner">查看合作方式</a>
+            </div>
+          </article>
+
+          <article class="content-panel" id="section-business">
+            <div class="content-panel__media">
+              <img src="images/pattern-03.svg" alt="紫蓝色花纹渐变图" />
+            </div>
+            <div class="content-panel__text">
+              <span class="content-panel__number">03</span>
+              <h2>更高效的业务系统</h2>
+              <p>
+                从客户管理、销售流程到内部协作，统一的业务系统能帮助团队减少重复工作，让信息流动更自然，决策更及时。
+              </p>
+              <a class="text-link" href="#section-business">探索业务系统</a>
+            </div>
+          </article>
+
+          <article class="content-panel" id="section-products">
+            <div class="content-panel__media">
+              <img src="images/pattern-04.svg" alt="黄色绿色花纹渐变图" />
+            </div>
+            <div class="content-panel__text">
+              <span class="content-panel__number">04</span>
+              <h2>灵活组合的产品方案</h2>
+              <p>
+                不同规模的企业有不同需求。模块化产品可以按需启用，也可以组合成完整套件，既控制预算，也保留扩展空间。
+              </p>
+              <a class="text-link" href="#section-products">查看产品组合</a>
+            </div>
+          </article>
+
+          <article class="content-panel" id="section-community">
+            <div class="content-panel__media">
+              <img src="images/pattern-05.svg" alt="青绿色花纹渐变图" />
+            </div>
+            <div class="content-panel__text">
+              <span class="content-panel__number">05</span>
+              <h2>面向未来的社区承诺</h2>
+              <p>
+                企业不仅服务客户，也与社区共同成长。我们相信技术、人才和长期投入能够为当地经济和行业生态创造持续价值。
+              </p>
+              <a class="text-link" href="#section-community">了解社区承诺</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 模拟下方普通内容，用来验证 sticky 已经停止跟随 -->
+    <section class="outro-section">
+      <div class="container narrow">
+        <h2>下方普通内容</h2>
+        <p>
+          到达这里后，左侧菜单已经离开粘性状态，因为它只在上方 sticky-showcase 外层容器内生效。
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

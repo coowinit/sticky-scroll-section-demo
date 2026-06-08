@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="675" viewBox="0 0 900 675" role="img" aria-label="Purple blue abstract gradient pattern">
+  <defs>
+    <linearGradient id="g" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#312e81"/>
+      <stop offset="0.5" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <pattern id="p" width="84" height="84" patternUnits="userSpaceOnUse" patternTransform="rotate(-18)">
+      <rect x="12" y="12" width="60" height="60" rx="18" fill="none" stroke="#ffffff" stroke-opacity=".24" stroke-width="5"/>
+      <circle cx="42" cy="42" r="10" fill="#ffffff" fill-opacity=".22"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="675" fill="url(#g)"/>
+  <rect width="900" height="675" fill="url(#p)"/>
+  <circle cx="720" cy="160" r="220" fill="#ffffff" fill-opacity=".18"/>
+  <circle cx="220" cy="530" r="250" fill="#0ea5e9" fill-opacity=".2"/>
+  <path d="M-20 500 C120 330 260 360 390 420 C550 495 650 240 920 310" fill="none" stroke="#ffffff" stroke-opacity=".4" stroke-width="18"/>
+  <path d="M-30 560 C150 390 310 410 420 470 C570 545 720 335 930 385" fill="none" stroke="#ffffff" stroke-opacity=".22" stroke-width="10"/>
+</svg>

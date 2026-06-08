@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="675" viewBox="0 0 900 675" role="img" aria-label="Yellow green abstract gradient pattern">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#facc15"/>
+      <stop offset="0.45" stop-color="#84cc16"/>
+      <stop offset="1" stop-color="#14b8a6"/>
+    </linearGradient>
+    <pattern id="p" width="74" height="74" patternUnits="userSpaceOnUse">
+      <path d="M37 0 C60 20 60 54 37 74 C14 54 14 20 37 0Z" fill="#ffffff" fill-opacity=".17"/>
+      <path d="M0 37 C20 14 54 14 74 37 C54 60 20 60 0 37Z" fill="none" stroke="#ffffff" stroke-opacity=".28" stroke-width="4"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="675" fill="url(#g)"/>
+  <rect width="900" height="675" fill="url(#p)"/>
+  <circle cx="170" cy="140" r="210" fill="#ffffff" fill-opacity=".24"/>
+  <circle cx="720" cy="540" r="250" fill="#14532d" fill-opacity=".15"/>
+  <path d="M30 90 C210 170 260 270 420 245 C590 218 650 360 850 295" fill="none" stroke="#ffffff" stroke-opacity=".42" stroke-width="22" stroke-linecap="round"/>
+</svg>
